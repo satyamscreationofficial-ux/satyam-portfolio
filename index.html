@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Satyam Vishwakarma — Video Editor · AI Editing Specialist</title>
+<meta name="description" content="Video Editor with 3+ years of experience — YouTube long-form, Shorts, ads, talking-head, voice-over and AI-generated videos.">
+<meta property="og:title" content="Satyam Vishwakarma — Video Editor">
+<meta property="og:image" content="satyam.jpg">
+<meta name="theme-color" content="#0B0C0F">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Dark editing-suite look: near-black room, white type, one record-light red. The footage does the talking. */
+:root{color-scheme:dark;--bg:#0B0C0F;--bg2:#101116;--panel:#15161C;--line:#262833;--ink:#F3F4F6;--mute:#A4A8B3;--red:#E0352B}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,sans-serif;margin:0;line-height:1.05;text-wrap:balance}
+a{color:inherit}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(44px,6vw,96px) max(5vw,16px)}
+.alt{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.kick{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--mute);margin-bottom:14px}
+.kick::before{content:'';width:22px;height:3px;background:var(--red)}
+h2.big{font-size:clamp(34px,5vw,56px);text-transform:uppercase;font-weight:900}
+.lead{color:var(--mute);margin:12px 0 0;max-width:40em}
+
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px max(5vw,16px)}
+.logo{font-family:Archivo;font-weight:900;font-size:20px;text-decoration:none;letter-spacing:.5px;display:flex;align-items:center;gap:8px}
+.logo i{width:10px;height:10px;border-radius:50%;background:var(--red)}
+.links{display:flex;gap:2px;align-items:center}
+.links a{text-decoration:none;font-size:15px;font-weight:500;padding:10px 12px;border-radius:8px}
+.links a:hover{background:var(--line)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid transparent;cursor:pointer;font-family:inherit}
+.links a.btn{padding:0 18px;margin-left:6px}
+.btn.red{background:var(--red);color:#fff}.btn.red:hover{background:#c92a21}
+.btn.line{border-color:var(--line);color:var(--ink);background:transparent}.btn.line:hover{border-color:var(--mute)}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+
+/* HERO */
+.hero .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,4vw,60px);align-items:center}
+.me{display:flex;align-items:center;gap:14px;margin-bottom:22px}
+.me img{width:76px;height:76px;border-radius:50%;object-fit:cover;object-position:50% 25%;border:3px solid var(--red)}
+.rec{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--mute)}
+.rec b{width:9px;height:9px;border-radius:50%;background:var(--red);animation:blink 1.6s infinite}
+@keyframes blink{50%{opacity:.25}}
+.hero h1{font-weight:900;font-size:clamp(36px,4.1vw,58px);text-transform:uppercase;letter-spacing:-.5px;overflow-wrap:break-word}
+.hero .role{font-size:clamp(17px,1.8vw,21px);font-weight:600;margin:16px 0 12px;color:var(--ink)}
+.hero .role span{color:var(--red)}
+.hero p{color:var(--mute);max-width:32em;margin:0 0 26px}
+.ctas{display:flex;gap:10px;flex-wrap:wrap}
+.wall{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;position:relative}
+.wall .mon{grid-column:1/-1;aspect-ratio:16/9}
+.wall video{width:100%;height:100%;object-fit:cover;border-radius:12px;background:#000;display:block;border:1px solid var(--line)}
+.wall .ph{aspect-ratio:3/4}
+.wall .tag{position:absolute;left:12px;top:12px;background:rgba(0,0,0,.65);font-size:12px;font-weight:700;letter-spacing:1px;padding:4px 10px;border-radius:6px;display:flex;align-items:center;gap:6px}
+.wall .tag::before{content:'';width:7px;height:7px;border-radius:50%;background:var(--red);animation:blink 1.6s infinite}
+
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats div{padding:24px 18px;border-right:1px solid var(--line)}
+.stats div:last-child{border-right:0}
+.stats b{display:block;font-family:Archivo;font-weight:900;font-size:clamp(30px,4vw,44px);line-height:1}
+.stats span{color:var(--mute);font-size:14px}
+
+/* WORK */
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:24px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:600 15px Inter,sans-serif;cursor:pointer}
+.chip:hover{border-color:var(--mute)}
+.chip[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.chip span{opacity:.7;font-weight:500;margin-left:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:16px}
+.grid.wg{grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr))}
+.grp{margin-top:28px}
+.grp h3.gt{font-family:Archivo;font-size:18px;font-weight:800;text-transform:uppercase;margin:0 0 12px;color:var(--mute);letter-spacing:1px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;padding:0;text-align:left;color:var(--ink);font:inherit;cursor:pointer;display:flex;flex-direction:column;transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--red);transform:translateY(-3px)}
+.thumb{position:relative;background:#000;aspect-ratio:9/16;overflow:hidden}
+.card.wide .thumb{aspect-ratio:16/9}
+.thumb img,.thumb video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.thumb video{opacity:0;transition:opacity .3s}
+.card.live .thumb video{opacity:1}
+.thumb .pl{position:absolute;inset:0;display:grid;place-items:center;transition:opacity .3s}
+.card.live .thumb .pl{opacity:0}
+.thumb .pl i{width:56px;height:56px;border-radius:50%;background:rgba(224,53,43,.92);display:grid;place-items:center;box-shadow:0 6px 24px rgba(0,0,0,.5)}
+.thumb .pl i::after{content:'';border-left:16px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:5px}
+.thumb .dur{position:absolute;right:8px;bottom:8px;background:rgba(0,0,0,.75);color:#fff;font-size:12px;font-weight:600;padding:2px 8px;border-radius:6px}
+.thumb .ai{position:absolute;left:8px;top:8px;background:var(--red);color:#fff;font-size:11px;font-weight:700;padding:2px 8px;border-radius:6px}
+.card .body{padding:12px 14px 14px}
+.card h3{font-family:Inter;font-size:15px;font-weight:700;line-height:1.3}
+.card p{margin:4px 0 0;font-size:13px;color:var(--mute)}
+
+dialog{border:0;padding:0;background:#000;border-radius:14px;max-width:min(94vw,1000px);width:auto;color:#fff;overflow:visible}
+dialog.tall{max-width:min(94vw,440px)}
+dialog::backdrop{background:rgba(0,0,0,.88)}
+dialog video{display:block;max-width:100%;max-height:80vh;margin:0 auto;border-radius:14px 14px 0 0}
+dialog .cap{padding:12px 14px;font-weight:600;display:flex;justify-content:space-between;gap:10px;align-items:center}
+dialog .cap small{display:block;color:var(--mute);font-weight:500;font-size:13px}
+.ctl{display:flex;gap:8px;flex:none}
+.x,.nv{width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:#111;font-size:22px;cursor:pointer;flex:none;line-height:1}
+.nv{background:#24262f;color:#fff;font-size:20px}
+
+/* ABOUT */
+.about .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:start}
+.photo{position:relative}
+.photo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:18px;border:1px solid var(--line);display:block;filter:saturate(.95)}
+.photo .badge{position:absolute;left:16px;bottom:16px;right:16px;background:rgba(11,12,15,.85);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;justify-content:space-between;gap:10px;align-items:center;font-size:14px}
+.photo .badge b{font-size:16px}
+.photo .badge span{color:var(--mute)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:26px;margin-top:30px}
+.cols h3{font-family:Archivo;font-size:14px;letter-spacing:2px;text-transform:uppercase;color:var(--mute);margin-bottom:12px}
+.tools{display:flex;flex-wrap:wrap;gap:8px}
+.tools span{border:1px solid var(--line);background:var(--panel);border-radius:8px;padding:6px 12px;font-size:14px;font-weight:500}
+.tools span.ai{border-color:color-mix(in srgb,var(--red) 60%,var(--line))}
+.exp-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.exp-list li{font-weight:600;display:flex;gap:10px;align-items:center}
+.exp-list li::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--red)}
+.edu{display:grid;gap:14px}
+.edu div b{display:block;font-size:15px}
+.edu div span{color:var(--mute);font-size:14px}
+
+/* EXPERIENCE */
+.tl{margin-top:30px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:16px}
+.job{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}
+.job.now{border-color:color-mix(in srgb,var(--red) 60%,var(--line))}
+.job .top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline}
+.job h3{font-family:Inter;font-size:18px;font-weight:700}
+.job .when{font-size:13px;font-weight:600;color:var(--mute)}
+.job.now .when{color:var(--red)}
+.job .co{color:var(--mute);font-size:14px;margin:2px 0 12px}
+.job ul{margin:0;padding-left:18px;color:#D3D5DB;font-size:15px}
+.job li+li{margin-top:4px}
+
+/* CLIENTS */
+.cl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;margin-top:28px}
+.cl div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;align-items:center;gap:16px}
+.cl b{font-family:Archivo;font-weight:900;font-size:30px;line-height:1;min-width:3.2ch}
+.cl strong{display:block;font-size:16px}
+.cl span{color:var(--mute);font-size:14px}
+.more{margin-top:14px;background:var(--ink);color:var(--bg);border-radius:12px;padding:14px 18px;text-align:center;font-weight:700}
+.brands{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.brands span{border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:600;font-size:15px}
+
+/* CONTACT */
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:end}
+.contact h2{font-size:clamp(40px,6.5vw,80px);text-transform:uppercase;font-weight:900}
+.contact h2 em{font-style:normal;color:var(--red)}
+.cv a{display:flex;justify-content:space-between;gap:12px;padding:16px 0;border-bottom:1px solid var(--line);text-decoration:none;font-size:17px;min-height:44px}
+.cv a:hover b{color:var(--red)}
+.cv a span{color:var(--mute);font-size:14px;overflow-wrap:anywhere;text-align:right}
+footer{padding:20px max(5vw,16px) 30px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:900px){.hero .wrap,.contact .wrap,.about .wrap{grid-template-columns:1fr}.photo{max-width:420px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats div:nth-child(2){border-right:0}.stats div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media(max-width:700px){.links a:not(.btn){display:none}}
+</style>
+</head>
+<body>
+<nav aria-label="Main"><div class="wrap">
+  <a class="logo" href="#top"><i></i>SATYAM</a>
+  <div class="links"><a href="#work">Work</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#clients">Clients</a><a class="btn red" href="#contact">Hire me</a></div>
+</div></nav>
+
+<header class="band hero" id="top"><div class="wrap">
+  <div>
+    <div class="me"><img src="satyam.jpg" alt="Satyam Vishwakarma"><div class="rec"><b></b>Available for editing projects</div></div>
+    <h1>Satyam<br>Vishwakarma</h1>
+    <div class="role">Video Editor <span>·</span> AI Editing Specialist</div>
+    <p>3+ years creating high-impact videos for national and international clients — YouTube long-form, Shorts, ads, talking-head and voice-over videos, plus AI video generation and AI-powered editing workflows.</p>
+    <div class="ctas"><a class="btn red" href="#work">▶ Watch my work</a><a class="btn line" href="https://wa.me/919026091358">WhatsApp me</a></div>
+  </div>
+  <div class="wall" aria-hidden="true">
+    <div class="mon"><video src="https://drive.usercontent.google.com/download?id=1Br3tySssk_Ev5Kt9QaRB8t2EAB1ZtMSE&export=download&confirm=t" poster="https://drive.google.com/thumbnail?id=1Br3tySssk_Ev5Kt9QaRB8t2EAB1ZtMSE&sz=w720" muted autoplay loop playsinline preload="metadata"></video></div>
+    <div class="ph"><video src="https://drive.usercontent.google.com/download?id=1CIXeJrFuV5vOHYsIsNovRfXJxjxCZBqa&export=download&confirm=t" poster="https://drive.google.com/thumbnail?id=1CIXeJrFuV5vOHYsIsNovRfXJxjxCZBqa&sz=w720" muted autoplay loop playsinline preload="metadata"></video></div>
+    <div class="ph"><video src="https://drive.usercontent.google.com/download?id=11NT23l_dlycStGLB2FuipUnjOITwM3RE&export=download&confirm=t" poster="https://drive.google.com/thumbnail?id=11NT23l_dlycStGLB2FuipUnjOITwM3RE&sz=w720" muted autoplay loop playsinline preload="metadata"></video></div>
+    <div class="ph"><video src="https://drive.usercontent.google.com/download?id=1JtwiS_WehY0na6ccZFJGgl2nxZWcJPzp&export=download&confirm=t" poster="https://drive.google.com/thumbnail?id=1JtwiS_WehY0na6ccZFJGgl2nxZWcJPzp&sz=w720" muted autoplay loop playsinline preload="metadata"></video></div>
+    <span class="tag">SHOWREEL</span>
+  </div>
+</div></header>
+
+<section class="band" style="padding-top:0;padding-bottom:0"><div class="wrap stats">
+  <div><b>3+</b><span>years editing</span></div>
+  <div><b>1M+</b><span>subscriber channel edited for</span></div>
+  <div><b>400K+</b><span>follower creator edited for</span></div>
+  <div><b>19</b><span>videos to watch below</span></div>
+</div></section>
+
+<main>
+<section class="band" id="work"><div class="wrap">
+  <div class="head"><div><div class="kick">Portfolio</div><h2 class="big">Selected work</h2><p class="lead">Hover a video to preview it, click to watch with sound. Use the arrows in the player to go through all of them. </p></div></div>
+  <div class="chips" id="chips" role="group" aria-label="Filter videos"></div>
+  <div id="grid"></div>
+</div></section>
+
+<section class="band alt about" id="about"><div class="wrap">
+  <div class="photo">
+    <img src="satyam.jpg" alt="Portrait of Satyam Vishwakarma" loading="lazy">
+    <div class="badge"><div><b>Satyam Vishwakarma</b><br><span>Ayodhya, Uttar Pradesh</span></div><span>3+ yrs</span></div>
+  </div>
+  <div>
+    <div class="kick">About</div>
+    <h2 class="big">Editor who cuts for retention</h2>
+    <p class="lead">Video Editor with 3+ years of experience creating high-impact videos for national and international clients. Skilled in YouTube long-form, Shorts, ads, talking-head and voice-over videos, with strong expertise in AI video generation and AI-powered editing workflows.</p>
+    <div class="cols">
+      <div><h3>Expertise</h3><ul class="exp-list"><li>Video Editing</li><li>AI Video Generation</li><li>AI Tools</li></ul></div>
+      <div><h3>Software</h3><div class="tools"><span>Premiere Pro</span><span>After Effects</span><span>Photoshop</span><span>CapCut</span><span>Canva</span></div></div>
+      <div><h3>AI skills</h3><div class="tools"><span class="ai">ChatGPT &amp; Claude</span><span class="ai">Gemini</span><span class="ai">Grok</span><span class="ai">Google Flow</span><span class="ai">ElevenLabs Voiceover</span><span class="ai">AI Auto-Captions</span></div></div>
+      <div><h3>Education</h3><div class="edu">
+        <div><b>Bachelor of Arts (B.A.)</b><span>Gramodya Mahavidyalaya, Rampur Sardha, Ayodhya · Ongoing</span></div>
+        <div><b>ITI — Electrician</b><span>Prabha ITC, Faizabad · 2023 – 2025</span></div>
+        <div><b>ADCA in Computer</b><span>Course · 2023 – 2024</span></div>
+        <div><b>Intermediate (12th)</b><span>SNSA Inter College, Rampur Sardha · 2023</span></div>
+      </div></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="experience"><div class="wrap">
+  <div class="kick">Experience</div>
+  <h2 class="big">Where I've edited</h2>
+  <div class="tl">
+    <div class="job now"><div class="top"><h3>Video Editor</h3><span class="when">Dec 2024 – Present · 2 yrs</span></div><div class="co">Bugs Network · Full-time</div>
+      <ul><li>Edit client videos for YouTube, Shorts, Reels and ads on tight deadlines.</li><li>Add motion graphics, captions, sound design and colour correction.</li><li>Use AI tools to speed up rough cuts, captions and voice-overs.</li></ul></div>
+    <div class="job"><div class="top"><h3>Senior Video Editor</h3><span class="when">Jan 2026 – Sep 2026</span></div><div class="co">IBS · YouTube Channel</div>
+      <ul><li>Edited long-form videos and Shorts from raw footage to final upload.</li><li>Boosted retention with tight pacing, B-roll and text animations.</li><li>Handled multiple freelance clients alongside channel deadlines.</li></ul></div>
+    <div class="job"><div class="top"><h3>Senior Video Editor</h3><span class="when">Contract</span></div><div class="co">Loto Holidays</div>
+      <ul><li>Produced promotional videos for social media and ad campaigns.</li><li>Edited Reels and short-form content built to hook viewers fast.</li><li>Kept a consistent brand look across all video content.</li></ul></div>
+    <div class="job"><div class="top"><h3>Video Editor</h3><span class="when">Finance content</span></div><div class="co">Market Million</div>
+      <ul><li>Edited finance and market-focused videos for YouTube and social media.</li><li>Turned complex topics into clear, engaging edits with graphics and captions.</li></ul></div>
+    <div class="job"><div class="top"><h3>Video Editor</h3><span class="when">Instagram</span></div><div class="co">@Madhavsinhaaa · Instagram Influencer</div>
+      <ul><li>Edited Reels and short-form content for an Instagram creator.</li><li>Created trend-driven, fast-paced edits built for reach and engagement.</li></ul></div>
+    <div class="job"><div class="top"><h3>Freelance Video Editor</h3><span class="when">YouTube creators</span></div><div class="co">Independent</div>
+      <ul><li>Edit long-form, Shorts, talking-head and voice-over videos.</li><li>Handle multiple clients at once with on-time delivery.</li></ul></div>
+  </div>
+</div></section>
+
+<section class="band alt" id="clients"><div class="wrap">
+  <div class="kick">Clients</div>
+  <h2 class="big">Creators I've edited for</h2>
+  <div class="cl">
+    <div><b>1M+</b><div><strong>The Freedom Voice</strong><span>YouTube subscribers</span></div></div>
+    <div><b>400K+</b><div><strong>@Madhavsinhaaa</strong><span>Instagram followers</span></div></div>
+    <div><b>100K+</b><div><strong>Dinesh Verse</strong><span>YouTube subscribers</span></div></div>
+    <div><b>15K+</b><div><strong>Max Trader</strong><span>YouTube subscribers</span></div></div>
+  </div>
+  <div class="brands"><span>Bugs Network</span><span>IBS</span><span>Loto Holidays</span><span>Market Million</span></div>
+  <div class="more">Worked with many Creators, Agencies &amp; Businesses</div>
+</div></section>
+</main>
+
+<section class="band contact" id="contact"><div class="wrap">
+  <h2>Got footage?<br><em>Let’s cut it.</em></h2>
+  <div class="cv">
+    <a href="https://wa.me/919026091358"><b>WhatsApp</b><span>+91 90260 91358</span></a>
+    <a href="tel:+919026091358"><b>Call</b><span>+91 90260 91358</span></a>
+    <a href="mailto:satyams.creationofficial@gmail.com"><b>Email</b><span>satyams.creationofficial@gmail.com</span></a>
+    <a href="#top"><b>Based in</b><span>Ayodhya, Uttar Pradesh</span></a>
+  </div>
+</div></section>
+<footer><div class="wrap"><span>© 2026 Satyam Vishwakarma</span><span>Video Editing · AI Video Generation · AI Tools</span></div></footer>
+
+<dialog id="dlg" aria-label="Video player">
+  <video id="dv" controls playsinline></video>
+  <div class="cap"><div><span id="dt"></span><small id="ds"></small></div>
+    <div class="ctl"><button class="nv" id="prev" aria-label="Previous video">‹</button><button class="nv" id="next" aria-label="Next video">›</button><button class="x" id="close" aria-label="Close">×</button></div></div>
+</dialog>
+
+<script>
+{
+const CATS=[{id:'all',name:'All'},{id:'long',name:'Long-form'},{id:'shorts',name:'Shorts & Reels'},{id:'ai',name:'AI Videos'}];
+const V=[
+ {id:'L1',c:'long',t:'Illustrated Storytelling Video',s:'2D illustrated story with narration',d:'0:55'},
+ {id:'L2',c:'long',t:'Trading App Review — Talking Head',s:'YouTube review with screen inserts',d:'1:30'},
+ {id:'L4',c:'long',t:'Animated Math Lesson',s:'Educational explainer animation',d:'1:30'},
+ {id:'L5',c:'long',t:'Whiteboard Animation Explainer',s:'Hand-drawn style story video',d:'1:30'},
+ {id:'L3',c:'long',t:'Minecraft Gameplay Edit',s:'Gaming video with effects',d:'1:30'},
+ {id:'S11',c:'shorts',ai:1,t:'AI Skeleton Explainer',s:'AI character with kinetic captions',d:'0:47'},
+ {id:'S3',c:'shorts',t:'Travel Reel — Luxury Stays',s:'Cinematic travel montage',d:'0:18'},
+ {id:'S13',c:'shorts',ai:1,t:'AI Horror Story Reel',s:'AI-generated short story',d:'1:21'},
+ {id:'S6',c:'shorts',t:'Brand Story Reel',s:'Talking head with product cutaways',d:'1:00'},
+ {id:'S7',c:'shorts',ai:1,t:'AI Product Ad — Night Lamp',s:'AI-generated product commercial',d:'0:39'},
+ {id:'S4',c:'shorts',t:'Health Explainer Reel',s:'Talking head with 3D visuals',d:'1:38'},
+ {id:'S9',c:'shorts',ai:1,t:'AI Character Story',s:'AI story with captions',d:'1:01'},
+ {id:'S5',c:'shorts',t:'Nature Travel Reel',s:'Waterfalls and landscapes montage',d:'0:40'},
+ {id:'S8',c:'shorts',t:'Power of Niche Audience',s:'Business talking-head reel',d:'0:53'},
+ {id:'S10',c:'shorts',ai:1,t:'AI App Promo Reel',s:'AI character and app demo',d:'0:51'},
+ {id:'S12',c:'shorts',ai:1,t:'AI Avatar App Promo',s:'Animated AI avatar ad',d:'0:35'},
+ {id:'S14',c:'shorts',t:'Product Ad — Protein',s:'UGC-style product ad',d:'0:56'},
+ {id:'S1',c:'shorts',t:'Facts Reel',s:'B-roll storytelling with captions',d:'0:53'},
+ {id:'S2',c:'shorts',t:'Documentary-style Reel',s:'Cinematic short with archival feel',d:'1:20'}
+];
+const D={"L1": "1Br3tySssk_Ev5Kt9QaRB8t2EAB1ZtMSE", "L2": "1i3arU4ikrA1rxzDoFLQnc3An8yLA_sV5", "L3": "1HqdRqkueNIl3YSDRiVO_MRCg7QdK_24z", "L4": "1XUsubbGp6RmNVDd51WC41XQFxOnEEYFT", "L5": "1Kv0OlsjFyRp5YdmDF7lugdBePNDP-fIK", "S1": "1Yo5kZ28k0CmW9X4WvGxIL8KvSwvwskf1", "S2": "1Gug1OFG-6gGkYNrt0mMhl5Chbr_BUo5M", "S3": "11NT23l_dlycStGLB2FuipUnjOITwM3RE", "S4": "1oEFtpFKPiuEfjvHJqOUVqg18Zq5k85BO", "S5": "1nDJmRjd54kwG4wzk2Ve6698Zf7eHRSGj", "S6": "1hKTwxOo_7ZT_RXjhtPSRfARAoy8GpUgL", "S7": "1JDXwZPC7ZwG4xuAxSjMhUtjDI1QtfJGu", "S8": "1ov1-7Xnr1hz0UWHTODGTsuR7gCwQzHVF", "S9": "16adU0FQ-lF22kYExx0mVtXX_5YLlK5EU", "S10": "1EMuTS-zPctHr22EQIbC_aoMD3WuwuhCU", "S11": "1CIXeJrFuV5vOHYsIsNovRfXJxjxCZBqa", "S12": "1dMpjaThy9wP2HTDjqJWH0PnSUovAcMEx", "S13": "1JtwiS_WehY0na6ccZFJGgl2nxZWcJPzp", "S14": "1jUdbQkLCqaXhpoNCpMwW0mAwVRhJIpZ6"};
+const VS=k=>'https://drive.usercontent.google.com/download?id='+D[k]+'&export=download&confirm=t',TH=k=>'https://drive.google.com/thumbnail?id='+D[k]+'&sz=w720';
+const esc=x=>String(x).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const inCat=(v,c)=>c==='all'||(c==='ai'?v.ai:v.c===c);
+const $=id=>document.getElementById(id);
+const chips=$('chips'),grid=$('grid'),dlg=$('dlg'),dv=$('dv');
+const canHover=matchMedia('(hover:hover) and (pointer:fine)').matches;
+let cur='all',order=[],pos=0;
+function render(){
+ chips.innerHTML=CATS.map(c=>`<button class="chip" data-c="${c.id}" aria-pressed="${c.id===cur}">${esc(c.name)}<span>${V.filter(v=>inCat(v,c.id)).length}</span></button>`).join('');
+ const list=V.map((v,i)=>({v,i})).filter(o=>inCat(o.v,cur));
+ const cardH=({v,i})=>`<button class="card${v.c==='long'?' wide':''}" data-i="${i}" aria-label="Play ${esc(v.t)}"><div class="thumb"><img src="${TH(v.id)}" alt="" referrerpolicy="no-referrer" loading="lazy"><div class="pl"><i></i></div>${v.ai?'<span class="ai">AI</span>':''}<span class="dur">${esc(v.d)}</span></div><div class="body"><h3>${esc(v.t)}</h3><p>${esc(v.s)}</p></div></button>`;
+ const lg=list.filter(o=>o.v.c==='long'),sh=list.filter(o=>o.v.c!=='long');
+ order=[...lg,...sh].map(o=>o.i);
+ const grp=(t,arr,cls)=>arr.length?`<div class="grp">${cur==='all'?`<h3 class="gt">${t}</h3>`:''}<div class="grid${cls}">${arr.map(cardH).join('')}</div></div>`:'';
+ grid.innerHTML=grp('Long-form',lg,' wg')+grp('Shorts &amp; Reels',sh,'');
+}
+// hover preview (muted) on desktop
+if(canHover){
+ grid.addEventListener('mouseover',e=>{const b=e.target.closest('.card');if(!b||b.classList.contains('live'))return;
+  const v=V[+b.dataset.i],th=b.querySelector('.thumb');let pv=th.querySelector('video');
+  if(!pv){pv=document.createElement('video');pv.muted=true;pv.loop=true;pv.playsInline=true;pv.preload='auto';pv.src=VS(v.id);th.insertBefore(pv,th.querySelector('.pl'))}
+  pv.play().then(()=>b.classList.add('live')).catch(()=>{});});
+ grid.addEventListener('mouseout',e=>{const b=e.target.closest('.card');if(!b||b.contains(e.relatedTarget))return;
+  const pv=b.querySelector('.thumb video');b.classList.remove('live');if(pv){pv.pause();pv.currentTime=0}});
+}
+function open(i){const v=V[i];pos=order.indexOf(i);
+ dlg.classList.toggle('tall',v.c!=='long');dv.src=VS(v.id);dv.poster=TH(v.id);
+ $('dt').textContent=v.t;$('ds').textContent=v.s+' · '+v.d;
+ if(!dlg.open){try{dlg.showModal()}catch(_){dlg.setAttribute('open','')}}
+ dv.play().catch(()=>{});}
+const step=d=>{if(!order.length)return;pos=(pos+d+order.length)%order.length;open(order[pos])};
+chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;cur=b.dataset.c;render()});
+grid.addEventListener('click',e=>{const b=e.target.closest('.card');if(!b)return;
+ const pv=b.querySelector('.thumb video');if(pv)pv.pause();open(+b.dataset.i)});
+$('prev').addEventListener('click',()=>step(-1));$('next').addEventListener('click',()=>step(1));
+$('close').addEventListener('click',()=>dlg.close());
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+dlg.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+dlg.addEventListener('close',()=>{dv.pause();dv.removeAttribute('src');dv.load()});
+dv.addEventListener('ended',()=>step(1));
+render();
+}
+</script>
+</body>
+</html>
